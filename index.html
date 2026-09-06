@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link href="styles.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+<title>Home</title>
+
+<!-- 
+requirements:
+- mobile-first approach
+- boostrap OR css grid/flexbox
+-->
+
+<nav>
+    <div class="collapse bg-warning" id="collapseExample">
+        <div class="card card-body">
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+    
+    <!-- navigation bar -->
+<div style="background-color: var(--navbar)">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"> <span class="bi bi-globe"></span> ITWD6.408</a>
+
+            <button class="btn d-inline d-lg-none "data-bs-toggle=collapse data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                <span class="bi bi-search fs-2"></span></button>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span></button>
+        
+            <!-- page buttons -->
+
+            <div class="collapse navbar-collapse d-lg-flex justify-content-start" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                      <a class="nav-link active text-success p-2" aria-current="page" href="#">HOME</a></li>
+                    <li class="nav-item">
+                      <a class="nav-link active p-2" href="forms.html">FORMS</a></li>
+                    <li class="nav-item">
+                      <a class="nav-link active p-2" href="webapi.html">WebAPI</a></li>
+                    <li class="nav-item">
+                      <a class="nav-link active p-2" href="javascript.html">JAVASCRIPT</a></li>
+                    <li class="nav-item">
+                      <a class="nav-link active p-2" href="research.html">RESEARCH</a></li>
+                </ul>
+            </div>
+
+                <button class="btn d-none d-sm-none d-md-none d-lg-inline align-end" data-bs-toggle=collapse data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                    <span class="bi bi-search fs-2"></span></button>
+
+        </div>
+</div>
+
+</nav>
+<body>
+
+<!-- showcase -->
+
+<section class="container-fluid" style="position: relative; min-height: 40vh">
+    <div class="showcase_bg"></div>
+        <div class="showcase_txt">
+            <p>Advanced Internet and Web Page Development</p>
+            <h1>Chloe Cawood</h1>
+            <p>Website Developer</p>
+        </div>
+</section>
+
+<div class="container-fluid px-0">
+<div class="row g-0">
+    <!-- biography -->
+    <div class="col-12 col-lg-6" style="background-color: var(--biography); min-height: 20vh; padding-bottom: 15px">
+        <h2 style="padding: 10px">BIO</h2>
+            <div class="row">
+                <div class="col-12 col-md-4"><img id="portrait" class="img-fluid" src="images/square.png"></div>
+                <div class="col-12 col-md-8" style="padding-right: 15px">Kia Ora! I am a second year student at the Eastern Institute of Technology, studying Computing Systems. I am an internet sleuth with a passion for gaming, reading, and coding -- I have been developing websites and casually coding since the age of eleven! I am deeply involved in many online communities where I aim to hone my skills and learn more about the world. My passion for the internet is something that has always driven me forward, and I am excited to finish this course in order to pursue a career that will leave me feeling fulfilled.</div>
+            </div>
+    </div>
+
+    <!-- web technologies -->
+    <div class="col-12 col-lg-6" style="background-color: var(--webtech); min-height: 20vh">
+        <h2 style="padding: 10px">WEB TECHNOLOGIES</h2>
+            <div class="row">
+                <div class="col-12 col-md-8" style="padding-left: 50px; padding-bottom:15px">- HTML and CSS<br>- Visual Studio Code<br>- Google Drive/Applications<br> - Website Design<br>- GitHub</div>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<!-- competences -->
+
+<section class="container-fluid" style="min-height: 20vh; background-color: var(--competence)">
+    <h3 style="padding: 10px">WEBSITE DEVELOPMENT COMPETENCIES</h3>
+    <div class="row">
+        <div class="col-12 col-lg-4 p-2">
+            <div class="flipcard">
+                <div class="flipcard-inner">
+                    <!-- flipcard front -->
+                    <div class="flipcard-front" style="background-color: #ffffff;">
+                        <h4>MARK-UP (HTML5)</h4>
+                        <img src="images/html5.png" alt="HTML5 icon" style="width: 3rem; height: 3rem;">
+                    </div>
+                
+                <!-- flipcard back -->    
+                    <div class="flipcard-back" style="background-color: #ffffff">
+                        <div class="stars-row">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star text-warning"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="col-12 col-lg-4 p-2">
+            <div class="flipcard">
+                <div class="flipcard-inner">
+                    <!-- flipcard front -->
+                    <div class="flipcard-front" style="background-color: #ffffff;">
+                        <h4>STYLING (CSS3)</h4>
+                        <img src="images/css3.png" alt="CSS3 icon" style="width: 3rem; height: 3rem;">
+                    </div>
+                
+                <!-- flipcard back -->    
+                    <div class="flipcard-back" style="background-color: #ffffff">
+                        <div class="stars-row">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-half text-warning"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-lg-4 p-2">
+            <div class="flipcard">
+                <div class="flipcard-inner">
+                    <!-- flipcard front -->
+                    <div class="flipcard-front" style="background-color: #ffffff;">
+                        <h4>JAVASCRIPT</h4>
+                        <img src="images/javascript.png" alt="Javascript icon" style="width: 3rem; height: 3rem;">
+                    </div>
+                
+                <!-- flipcard back -->    
+                    <div class="flipcard-back" style="background-color: #ffffff">
+                        <div class="stars-row">
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                            <i class="bi bi-star-half text-warning"></i>
+                            <i class="bi bi-star text-warning"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- authenticity -->
+<section class="container-fluid" style="min-height: 20vh; background-color: var(--statement);">
+    <h3 style="padding: 5px">Statement of Authenticity</h3>
+    <p class="ms-3 ms-md-5" style="padding-bottom: 15px">
+        I confirm that: <br>
+        - This is an original assessment and is entirely my own work. <br>
+        - It contains no material previously published or written by another person or myself except where due acknowledgement is made in the text.<br>
+        - No material which to a substantial extent, has been submitted for any other academic course, is included without acknowledgement.
+    </p>
+</section>
+</body>
+
+<!-- footer -->
+
+     <footer class="container-fluid" style="background-color: var(--navbar);">
+        <div class="row">
+            <div class="col-12 col-md-4 d-flex justify-content-center align-items-center d-lg-block">
+            <h3 style="padding-top: 5px;">
+                <span class="bi bi-linkedin m-1"></span>
+                <span class="bi bi-facebook text-primary m-1"></span>
+                <span class="bi bi-twitter text-info m-1"></span>
+                <span class="bi bi-youtube text-danger m-1"></span>
+            </h3>
+        </div>
+        <!-- author name -->
+            <div class="col-8 col-md-4 d-flex justify-content-center align-items-center">
+              <p cass="fs-6" style="padding-top: 8px;">© Chloe Cawood</p>
+            </div>
+        <!-- privacy policy-->
+            <div class="col-4 col-md-4 d-flex justify-content-end align-items-center">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#PrivacyPolicyModal">
+                    Privacy Policy
+                </button>
+
+                <div class="modal fade" id="PrivacyPolicyModal" tabindex="-1" aria-labelledby="PrivacyPolicyModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="PrivacyPolicyModalLabel">Privacy Policy</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Privacy Act 2020 <br>
+                            <br>
+                            The Privacy Act 2020 has a set of principles that govern how agencies (organisations and businesses) can collect, store, use and share personal information. All New Zealanders regardless of age or circumstance have privacy rights. <br>
+                            <br>
+                            The Privacy Act makes sure that:<br>
+                            <br>
+                            • you know when your information is being collected<br>
+                            • your information is used and shared appropriately<br>
+                            • your information is kept safe and secure<br>
+                            • you can get access to your information.<br>
+                        </div>
+                        <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</html>

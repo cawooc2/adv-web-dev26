@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Javascript</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="javascript.js" defer></script>
+
+
+<style>
+    :root {
+    --navbar: #fff0e7;
+    --showcase: #000000;
+    --biography: #a8ff5e;
+    --webtech: #325e55;
+    --competence: #e34c51;
+    --statement: #f26d43;
+}
+
+    html, body {
+        overflow-x: hidden;
+}
+    
+    * {
+        border-radius: 0 !important;
+}
+
+    @media(min-width: 992px) {
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        main {
+            flex: 1;
+        }
+    }
+
+    footer {
+        margin-top: auto;
+}
+
+    #slideshowContainer button {
+        padding: 6px 14px;
+        white-space: nowrap;
+        box-sizing: content-box;
+}
+
+</style>
+
+</head>
+
+
+<!-- navigation bar -->
+
+<nav>
+    <div class="collapse bg-warning" id="collapseExample">
+        <div class="card card-body">
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+    
+    <div style="background-color: var(--navbar)">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="javascript.html"> <span class="bi bi-globe"></span> ITWD6.408</a>
+
+                <button class="btn d-inline d-lg-none "data-bs-toggle=collapse data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                    <span class="bi bi-search fs-2"></span></button>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span></button>
+            
+                <!-- page buttons -->
+
+                <div class="collapse navbar-collapse d-lg-flex justify-content-start" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                        <a class="nav-link active p-2" href="index.html">HOME</a></li>
+                        <li class="nav-item">
+                        <a class="nav-link active p-2" href="forms.html">FORMS</a></li>
+                        <li class="nav-item">
+                        <a class="nav-link active p-2" href="webapi.html">WebAPI</a></li>
+                        <li class="nav-item">
+                        <a class="nav-link active text-success p-2" art-current="page" href="#">JAVASCRIPT</a></li>
+                        <li class="nav-item">
+                        <a class="nav-link active p-2" href="research.html">RESEARCH</a></li>
+                    </ul>
+                </div>
+
+                    <button class="btn d-none d-sm-none d-md-none d-lg-inline align-end" data-bs-toggle=collapse data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+                        <span class="bi bi-search fs-2"></span></button>
+
+            </div>
+    </div>
+</nav>
+
+
+<!-- body -->
+
+<body>
+
+    <div class="accordion row" id="accordionExample">
+
+        <div class="row col-12 col-lg-3">
+            <h2 class="accordion-header col-6 col-lg-12">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                    Demo #1
+                </button>
+            </h2>
+
+            <h2 class="accordion-header col-6 col-lg-12">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                    Demo #2
+                </button>
+            </h2>
+
+            <h2 class="accordion-header col-6 col-lg-12">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                    Demo #3
+                </button>
+            </h2>
+
+            <h2 class="accordion-header col-6 col-lg-12">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                    Demo #4
+                </button>
+            </h2>
+        </div>
+
+        <div class="col-12 col-lg-9">
+            <div id="ChangingBox" class="accordion-item bg-success" style="background-color: var(--biography)">
+                <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div id="demo1Content" class="accordion-body" style="min-height: 50vh">
+                        <h2>Slideshows</h2>
+
+                        <div>
+                            <h1>Dropdown Controls Demo</h1>
+
+                            <div class="controls">
+                                <label for="background">Background Colour:</label>
+                                <select id="background">
+                                    <option value="white" selected>White</option>
+                                    <option value="lightblue">Light Blue</option>
+                                    <option value="green">Green</option>
+                                    <option value="lightyellow">Light Yellow</option>
+                                    <option value="grey">Grey</option>
+                                </select>
+                                    
+                                <label for="size">Text Size:</label>
+                                <select id="size">
+                                    <option value="12px">Small</option>
+                                    <option value="16px">Medium</option>
+                                    <option value="21px">Large</option>
+                                </select>
+                            </div>
+
+                            <div id="slideshowContainer">
+                                <div style="padding: 10px">
+                                  <h4 id="manual-slide-title">The The Shawshank Redemption</h4>
+                                  <p id="manual-slide-year">1994</p>
+                                  <img id="manual-slide-image" src="https://www.filmsite.org/posters/shawshankredemption.jpg" height="300px">
+                                </div>
+                                    <br>
+                                <button onclick="previousSlide()">PREVIOUS</button>
+                                <button onclick="nextSlide()">NEXT</button>		
+                                
+                                <hr>
+
+                                <h2>Automatical Slideshow</h2>
+                                <div>
+                                  <h4 id="auto-slide-title">The The Shawshank Redemption</h4>
+                                   <p id="auto-slide-year">1994</p>
+                                  <img id="auto-slide-image" src="https://www.filmsite.org/posters/shawshankredemption.jpg" height="300px">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item bg-success" style="background-color: var(--biography)">
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body" style="min-height: 50vh">
+                        <div class="container my-5">
+                            <div class="card shadow-sm mb-5">
+                                <div class="row g-0">
+                                    <div class="col-md-5">
+                                        <img id="productImage" class="w-100" alt="Product Image">
+                                    </div>
+                                    
+                                    <div class="col-md-7">
+                                        <div class="card-body">
+                                          <span class="badge bg-primary mb-2" id="productCategory"></span>
+                                            <h2 id="productName"></h2>
+                                            <h3 class="text-success mb-3" id="productPrice"></h3>
+                                          <p id="productDescription"></p>
+                                          <div class="mb-2"><strong>Status:</strong><span id="stockStatus"></span></div>
+                                          <div><strong>Stock Quantity:</strong><span id="stockQuantity"></span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="mb-4">
+                                <h3>Customer Reviews</h3>
+                                <div id="reviewsContainer"></div>
+                            </div>
+                              
+                            <div class="card shadow-sm">
+                                <div class="card-header">
+                                    <h4 class="mb-0">Add a Review</h4>
+                                </div>
+                                <div class="card-body">
+                                    <form id="reviewForm">
+                                        <div class="mb-3">
+                                          <label class="form-label">Your Name</label>
+                                          <input type="text" id="reviewUser" class="form-control" required>
+                                        </div>
+                              
+                                        <div class="mb-3">
+                                          <label class="form-label">Rating</label>
+                                          <select id="reviewRating" class="form-select" required>
+                                              <option value="">Select Rating</option>
+                                              <option value="5">★★★★★ (5)</option>
+                                              <option value="4">★★★★☆ (4)</option>
+                                              <option value="3">★★★☆☆ (3)</option>
+                                              <option value="2">★★☆☆☆ (2)</option>
+                                              <option value="1">★☆☆☆☆ (1)</option>
+                                          </select>
+                                        </div>
+                              
+                                        <div class="mb-3">
+                                          <label class="form-label">Comment</label>
+                                          <textarea id="reviewComment" class="form-control" rows="4" required></textarea>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">Submit</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item bg-success" style="background-color: var(--biography)">
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body" style="min-height: 50vh">
+                        <h3>Authentication Feature</h3>
+                        <hr>
+                        <h4>Sign Up</h4>
+                        <p>Allows the user to create an account by inserting their email and hashed password into the database.</p>
+                        
+                        <form id="signup-form">
+
+                            <label>Email:</label>
+                            <input type="email" id="signup-email" class="form-control" required>
+                            
+                            <label>Password:</label>
+                            <input type="password" id="signup-password" class="form-control" required>
+
+                            <button class="btn btn-primary mt-3" type="submit">Create Account</button>
+                        </form>
+
+                        <hr>
+
+                        <h4>Sign In</h4>
+                        <p>Allows existing users to log in by verifying their email and password hash.</p>
+
+                        <form id="signin-form">
+                            <label>Email:</label>
+                            <input type="email" id="signin-email" class="form-control" required>
+
+                            <label>Password:</label>
+                            <input type="password" id="signin-password" class="form-control" required>
+
+                            <button class="btn btn-primary mt-3" type="submit">Sign In</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item bg-success" style="background-color: var(--biography)">
+                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body" style="min-height: 50vh">
+
+                        <h2>Multi-Choice Quiz</h2>
+
+                        <hr>
+
+                        <div id="quiz">
+                            <h3>One Piece Devil Fruit Quiz</h3>
+
+                            <div class="quiz-question">
+                                <p><strong>1. Who does the Op-Op Fruit belong to?</strong></p>
+
+                                <div>
+                                    <input type="radio" name="question1" value="wrong">
+                                    <label>Bartolomeo</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question1" value="wrong">
+                                    <label>Tony Tony Chopper</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question1" value="wrong">
+                                    <label>Yamato</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question1" value="correct">
+                                    <label>Trafalgar Law</label>
+                                </div>
+                            </div>
+
+                            <br>
+
+                            <div class="quiz-question">
+                                <p><strong>2. Who does the Dark-Dark Fruit belong to?</strong></p>
+
+                                <div>
+                                    <input type="radio" name="question2" value="wrong">
+                                    <label>Kuzan</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question2" value="correct">
+                                    <label>Marshall D. Teach</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question2" value="wrong">
+                                    <label>Enel</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question2" value="wrong">
+                                    <label>Kalifa</label>
+                                </div>
+                            </div>
+
+                            <br>
+
+                            <div class="quiz-question">
+                                <p><strong>3. Who does the Lick-Lick Fruit belong to?</strong></p>
+
+                                <div>
+                                    <input type="radio" name="question3" value="wrong">
+                                    <label>Crocodile</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question3" value="correct">
+                                    <label>Charlotte Perospero</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question3" value="wrong">
+                                    <label>Pekoms</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question3" value="wrong">
+                                    <label>Blueno</label>
+                                </div>
+                            </div>
+
+                            <br>
+
+                            <div class="quiz-question">
+                                <p><strong>4. Who does the Calm-Calm Fruit belong to?</strong></p>
+
+                                <div>
+                                    <input type="radio" name="question4" value="wrong">
+                                    <label>Basil Hawkins</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question4" value="wrong">
+                                    <label>Charlotte Katakuri</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question4" value="correct">
+                                    <label>Donquixote Rosinante</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question4" value="wrong">
+                                    <label>Donquixote DoFlamingo</label>
+                                </div>
+                            </div>
+
+                            <br>
+
+                            <div class="quiz-question">
+                                <p><strong>5. Who does the Press-Press Fruit belong to?</strong></p>
+
+                                <div>
+                                    <input type="radio" name="question5" value="correct">
+                                    <label>Issho Fujitora</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question5" value="wrong">
+                                    <label>Caesar Clown</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question5" value="wrong">
+                                    <label>Rob Lucci</label>
+                                </div>
+
+                                <div>
+                                    <input type="radio" name="question5" value="wrong">
+                                    <label>Sakazuki</label>
+                                </div>
+
+                                <br>
+
+                                <button type="button" class="btn btn-dark" onclick="checkQuiz()">
+                                    Submit
+                                </button>
+
+                                <h4 id="quizResult"></h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+
+<!-- footer -->
+
+<footer class="container-fluid" style="background-color: var(--navbar);">
+    <div class="row">
+        <div class="col-12 col-md-4 d-flex justify-content-center align-items-center d-lg-block">
+        <h3 style="padding-top: 5px;">
+            <span class="bi bi-linkedin m-1"></span>
+            <span class="bi bi-facebook text-primary m-1"></span>
+            <span class="bi bi-twitter text-info m-1"></span>
+            <span class="bi bi-youtube text-danger m-1"></span>
+        </h3>
+        </div>
+        <!-- author name -->
+            <div class="col-8 col-md-4 d-flex justify-content-center align-items-center">
+              <p class="fs-6" style="padding-top: 8px;">© Chloe Cawood</p>
+            </div>
+        <!-- privacy policy-->
+            <div class="col-4 col-md-4 d-flex justify-content-end align-items-center">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#PrivacyPolicyModal">
+                    Privacy Policy
+                </button>
+
+                <div class="modal fade" id="PrivacyPolicyModal" tabindex="-1" aria-labelledby="PrivacyPolicyModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="PrivacyPolicyModalLabel">Privacy Policy</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Privacy Act 2020 <br>
+                            <br>
+                            The Privacy Act 2020 has a set of principles that govern how agencies (organisations and businesses) can collect, store, use and share personal information. All New Zealanders regardless of age or circumstance have privacy rights. <br>
+                            <br>
+                            The Privacy Act makes sure that:<br>
+                            <br>
+                            • you know when your information is being collected<br>
+                            • your information is used and shared appropriately<br>
+                            • your information is kept safe and secure<br>
+                            • you can get access to your information.<br>
+                        </div>
+                        <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</html>
