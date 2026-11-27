@@ -52,7 +52,7 @@ function AdvancedJS() {
                 <DropZone title='Selected' items={rightItems} zone='right'
                     onDrop={handleDrop} onDragOver={allowDrop} onDragStart={handleDragStart} />
             </div> },
-        { id: 3, title: 'Demo 3: Filter Bookings', body: <p>Refer to the bookings page after submitting a sucessful booking.</p> },b
+        { id: 3, title: 'Demo 3: Filter Bookings', body: <p>Refer to the bookings page after submitting a sucessful booking.</p> },
     ];
 
     // component ui: html rendering
